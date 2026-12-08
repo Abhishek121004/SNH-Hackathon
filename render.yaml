@@ -9,13 +9,25 @@ services:
     envVars:
       - key: INTENTOS_ENV
         value: production
+      - key: INTENTOS_WORKSPACE_NAME
+        sync: false
       - key: INTENTOS_DB_PATH
         value: /var/data/intentos.sqlite3
       - key: INTENTOS_ADMIN_PASSWORD
         sync: false
-      - key: INTENTOS_ANALYST_PASSWORD
+      - key: INTENTOS_ADMIN_EMAIL
         sync: false
-      - key: INTENTOS_VIEWER_PASSWORD
+      - key: INTENTOS_ADMIN_NAME
+        sync: false
+      - key: WOOCOMMERCE_URL
+        sync: false
+      - key: WOOCOMMERCE_CONSUMER_KEY
+        sync: false
+      - key: WOOCOMMERCE_CONSUMER_SECRET
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
         sync: false
     disk:
       name: webintentos-data
