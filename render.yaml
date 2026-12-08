@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: webintentos
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: INTENTOS_ENV
+        value: production
+      - key: INTENTOS_DB_PATH
+        value: /var/data/intentos.sqlite3
+      - key: INTENTOS_ADMIN_PASSWORD
+        sync: false
+      - key: INTENTOS_ANALYST_PASSWORD
+        sync: false
+      - key: INTENTOS_VIEWER_PASSWORD
+        sync: false
+    disk:
+      name: webintentos-data
+      mountPath: /var/data
+      sizeGB: 1

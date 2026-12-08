@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+intentos.sqlite3
+intentos.sqlite3-shm
+intentos.sqlite3-wal
